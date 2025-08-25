@@ -1,0 +1,56 @@
+[
+  {
+    "ContainingType": "QuierojugarService.Controllers.OrderController",
+    "Method": "EscribirEnMsjLog",
+    "RelativePath": "api/Order",
+    "HttpMethod": "",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "message",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.Void",
+        "MediaTypes": [],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "QuierojugarService.Controllers.OrderController",
+    "Method": "RecibirFactura",
+    "RelativePath": "api/Order/ProcesarFactura",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "factura",
+        "Type": "QuierojugarService.Models.Entities.FacturaElectronica",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "QuierojugarService.Controllers.OrderController",
+    "Method": "ObtenerRespuestaOrdenRigheTest",
+    "RelativePath": "api/Order/RecepcionFactura",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "JsonRecibido",
+        "Type": "System.Object",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]

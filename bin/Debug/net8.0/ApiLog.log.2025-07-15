@@ -1,0 +1,16 @@
+2025-07-15 10:56:10,712  INFO Microsoft.Hosting.Lifetime.? [?] - MESSAGE: Now listening on: http://0.0.0.0:5443
+ 2025-07-15 10:56:10,816  INFO Microsoft.Hosting.Lifetime.OnApplicationStarted [0] - MESSAGE: Application started. Press Ctrl+C to shut down.
+ 2025-07-15 10:56:10,820  INFO Microsoft.Hosting.Lifetime.OnApplicationStarted [0] - MESSAGE: Hosting environment: Development
+ 2025-07-15 10:56:10,821  INFO Microsoft.Hosting.Lifetime.Invoke [0] - MESSAGE: Content root path: D:\Repos\Quiero Jugar\QuierojugarService
+ 2025-07-15 10:56:13,276  WARN Microsoft.AspNetCore.HttpsPolicy.HttpsRedirectionMiddleware.? [?] - MESSAGE: Failed to determine the https port for redirect.
+ 2025-07-15 11:10:49,370  INFO Microsoft.Hosting.Lifetime.? [?] - MESSAGE: Now listening on: http://0.0.0.0:5443
+ 2025-07-15 11:10:49,449  INFO Microsoft.Hosting.Lifetime.OnApplicationStarted [0] - MESSAGE: Application started. Press Ctrl+C to shut down.
+ 2025-07-15 11:10:49,452  INFO Microsoft.Hosting.Lifetime.OnApplicationStarted [0] - MESSAGE: Hosting environment: Development
+ 2025-07-15 11:10:49,454  INFO Microsoft.Hosting.Lifetime.Invoke [0] - MESSAGE: Content root path: D:\Repos\Quiero Jugar\QuierojugarService
+ 2025-07-15 11:10:53,463  WARN Microsoft.AspNetCore.HttpsPolicy.HttpsRedirectionMiddleware.? [?] - MESSAGE: Failed to determine the https port for redirect.
+ 2025-07-15 11:19:08,339  INFO Microsoft.Hosting.Lifetime.? [?] - MESSAGE: Now listening on: http://0.0.0.0:5443
+ 2025-07-15 11:19:08,415  INFO Microsoft.Hosting.Lifetime.OnApplicationStarted [0] - MESSAGE: Application started. Press Ctrl+C to shut down.
+ 2025-07-15 11:19:08,417  INFO Microsoft.Hosting.Lifetime.OnApplicationStarted [0] - MESSAGE: Hosting environment: Development
+ 2025-07-15 11:19:08,418  INFO Microsoft.Hosting.Lifetime.Invoke [0] - MESSAGE: Content root path: D:\Repos\Quiero Jugar\QuierojugarService
+ 2025-07-15 11:19:19,316  WARN Microsoft.AspNetCore.HttpsPolicy.HttpsRedirectionMiddleware.? [?] - MESSAGE: Failed to determine the https port for redirect.
+ 

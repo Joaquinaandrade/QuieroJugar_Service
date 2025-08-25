@@ -1,0 +1,150 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Repos\\Quiero Jugar\\QuierojugarService\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0A859693-A458-40D8-886F-88C3D3B6D779}|QuierojugarService.csproj|d:\\repos\\quiero jugar\\quierojugarservice\\models\\entities\\factura.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0A859693-A458-40D8-886F-88C3D3B6D779}|QuierojugarService.csproj|solutionrelative:models\\entities\\factura.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0A859693-A458-40D8-886F-88C3D3B6D779}|QuierojugarService.csproj|d:\\repos\\quiero jugar\\quierojugarservice\\models\\services\\facturaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0A859693-A458-40D8-886F-88C3D3B6D779}|QuierojugarService.csproj|solutionrelative:models\\services\\facturaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0A859693-A458-40D8-886F-88C3D3B6D779}|QuierojugarService.csproj|d:\\repos\\quiero jugar\\quierojugarservice\\models\\entities\\facturaelectronica.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0A859693-A458-40D8-886F-88C3D3B6D779}|QuierojugarService.csproj|solutionrelative:models\\entities\\facturaelectronica.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0A859693-A458-40D8-886F-88C3D3B6D779}|QuierojugarService.csproj|d:\\repos\\quiero jugar\\quierojugarservice\\models\\entities\\facturaxml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0A859693-A458-40D8-886F-88C3D3B6D779}|QuierojugarService.csproj|solutionrelative:models\\entities\\facturaxml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0A859693-A458-40D8-886F-88C3D3B6D779}|QuierojugarService.csproj|d:\\repos\\quiero jugar\\quierojugarservice\\controllers\\ordercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0A859693-A458-40D8-886F-88C3D3B6D779}|QuierojugarService.csproj|solutionrelative:controllers\\ordercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0A859693-A458-40D8-886F-88C3D3B6D779}|QuierojugarService.csproj|d:\\repos\\quiero jugar\\quierojugarservice\\dbhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0A859693-A458-40D8-886F-88C3D3B6D779}|QuierojugarService.csproj|solutionrelative:dbhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0A859693-A458-40D8-886F-88C3D3B6D779}|QuierojugarService.csproj|d:\\repos\\quiero jugar\\quierojugarservice\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{0A859693-A458-40D8-886F-88C3D3B6D779}|QuierojugarService.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0A859693-A458-40D8-886F-88C3D3B6D779}|QuierojugarService.csproj|d:\\repos\\quiero jugar\\quierojugarservice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0A859693-A458-40D8-886F-88C3D3B6D779}|QuierojugarService.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Factura.cs",
+              "DocumentMoniker": "D:\\Repos\\Quiero Jugar\\QuierojugarService\\Models\\Entities\\Factura.cs",
+              "RelativeDocumentMoniker": "Models\\Entities\\Factura.cs",
+              "ToolTip": "D:\\Repos\\Quiero Jugar\\QuierojugarService\\Models\\Entities\\Factura.cs",
+              "RelativeToolTip": "Models\\Entities\\Factura.cs",
+              "ViewState": "AgIAAMgBAAAAAAAAAAApwOMBAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-21T13:44:52.518Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "FacturaXML.cs",
+              "DocumentMoniker": "D:\\Repos\\Quiero Jugar\\QuierojugarService\\Models\\Entities\\FacturaXML.cs",
+              "RelativeDocumentMoniker": "Models\\Entities\\FacturaXML.cs",
+              "ToolTip": "D:\\Repos\\Quiero Jugar\\QuierojugarService\\Models\\Entities\\FacturaXML.cs",
+              "RelativeToolTip": "Models\\Entities\\FacturaXML.cs",
+              "ViewState": "AgIAADUBAAAAAAAAAAAIwFoBAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-29T18:38:53.198Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "FacturaService.cs",
+              "DocumentMoniker": "D:\\Repos\\Quiero Jugar\\QuierojugarService\\Models\\Services\\FacturaService.cs",
+              "RelativeDocumentMoniker": "Models\\Services\\FacturaService.cs",
+              "ToolTip": "D:\\Repos\\Quiero Jugar\\QuierojugarService\\Models\\Services\\FacturaService.cs",
+              "RelativeToolTip": "Models\\Services\\FacturaService.cs",
+              "ViewState": "AgIAAEIBAAAAAAAAAAAAAN8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-21T14:28:00.363Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "FacturaElectronica.cs",
+              "DocumentMoniker": "D:\\Repos\\Quiero Jugar\\QuierojugarService\\Models\\Entities\\FacturaElectronica.cs",
+              "RelativeDocumentMoniker": "Models\\Entities\\FacturaElectronica.cs",
+              "ToolTip": "D:\\Repos\\Quiero Jugar\\QuierojugarService\\Models\\Entities\\FacturaElectronica.cs",
+              "RelativeToolTip": "Models\\Entities\\FacturaElectronica.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAoAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-21T14:00:58.139Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "DbHelper.cs",
+              "DocumentMoniker": "D:\\Repos\\Quiero Jugar\\QuierojugarService\\DbHelper.cs",
+              "RelativeDocumentMoniker": "DbHelper.cs",
+              "ToolTip": "D:\\Repos\\Quiero Jugar\\QuierojugarService\\DbHelper.cs",
+              "RelativeToolTip": "DbHelper.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAYwDwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-18T13:52:25.676Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "OrderController.cs",
+              "DocumentMoniker": "D:\\Repos\\Quiero Jugar\\QuierojugarService\\Controllers\\OrderController.cs",
+              "RelativeDocumentMoniker": "Controllers\\OrderController.cs",
+              "ToolTip": "D:\\Repos\\Quiero Jugar\\QuierojugarService\\Controllers\\OrderController.cs",
+              "RelativeToolTip": "Controllers\\OrderController.cs",
+              "ViewState": "AgIAAK0AAAAAAAAAAAAwwMQAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-14T18:48:18.878Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\Repos\\Quiero Jugar\\QuierojugarService\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "D:\\Repos\\Quiero Jugar\\QuierojugarService\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-07-14T20:08:47.031Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Repos\\Quiero Jugar\\QuierojugarService\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "D:\\Repos\\Quiero Jugar\\QuierojugarService\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAQwBUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-14T13:55:40.747Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

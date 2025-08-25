@@ -1,0 +1,79 @@
+2025-07-21 10:37:50,202  INFO Microsoft.Hosting.Lifetime.? [?] - MESSAGE: Now listening on: http://0.0.0.0:5443
+ 2025-07-21 10:37:50,275  INFO Microsoft.Hosting.Lifetime.OnApplicationStarted [0] - MESSAGE: Application started. Press Ctrl+C to shut down.
+ 2025-07-21 10:37:50,277  INFO Microsoft.Hosting.Lifetime.OnApplicationStarted [0] - MESSAGE: Hosting environment: Development
+ 2025-07-21 10:37:50,279  INFO Microsoft.Hosting.Lifetime.Invoke [0] - MESSAGE: Content root path: D:\Repos\Quiero Jugar\QuierojugarService
+ 2025-07-21 10:38:25,885  WARN Microsoft.AspNetCore.HttpsPolicy.HttpsRedirectionMiddleware.? [?] - MESSAGE: Failed to determine the https port for redirect.
+ 2025-07-21 10:44:34,713  INFO Microsoft.Hosting.Lifetime.? [?] - MESSAGE: Now listening on: http://0.0.0.0:5443
+ 2025-07-21 10:44:34,781  INFO Microsoft.Hosting.Lifetime.OnApplicationStarted [0] - MESSAGE: Application started. Press Ctrl+C to shut down.
+ 2025-07-21 10:44:34,783  INFO Microsoft.Hosting.Lifetime.OnApplicationStarted [0] - MESSAGE: Hosting environment: Development
+ 2025-07-21 10:44:34,784  INFO Microsoft.Hosting.Lifetime.Invoke [0] - MESSAGE: Content root path: D:\Repos\Quiero Jugar\QuierojugarService
+ 2025-07-21 10:44:39,359  WARN Microsoft.AspNetCore.HttpsPolicy.HttpsRedirectionMiddleware.? [?] - MESSAGE: Failed to determine the https port for redirect.
+ 2025-07-21 10:44:40,774  INFO BasicAuthenticationHandler.? [?] - MESSAGE: BasicAuthentication was not authenticated. Failure message: Invalid Username or Password
+ 2025-07-21 10:53:08,290  INFO Microsoft.Hosting.Lifetime.? [?] - MESSAGE: Now listening on: http://0.0.0.0:5443
+ 2025-07-21 10:53:08,351  INFO Microsoft.Hosting.Lifetime.OnApplicationStarted [0] - MESSAGE: Application started. Press Ctrl+C to shut down.
+ 2025-07-21 10:53:08,353  INFO Microsoft.Hosting.Lifetime.OnApplicationStarted [0] - MESSAGE: Hosting environment: Development
+ 2025-07-21 10:53:08,354  INFO Microsoft.Hosting.Lifetime.Invoke [0] - MESSAGE: Content root path: D:\Repos\Quiero Jugar\QuierojugarService
+ 2025-07-21 10:53:18,544  WARN Microsoft.AspNetCore.HttpsPolicy.HttpsRedirectionMiddleware.? [?] - MESSAGE: Failed to determine the https port for redirect.
+ 2025-07-21 10:53:19,973  INFO BasicAuthenticationHandler.? [?] - MESSAGE: BasicAuthentication was not authenticated. Failure message: Invalid Username or Password
+ 2025-07-21 10:59:57,657  INFO Microsoft.Hosting.Lifetime.? [?] - MESSAGE: Now listening on: http://0.0.0.0:5443
+ 2025-07-21 10:59:57,716  INFO Microsoft.Hosting.Lifetime.OnApplicationStarted [0] - MESSAGE: Application started. Press Ctrl+C to shut down.
+ 2025-07-21 10:59:57,718  INFO Microsoft.Hosting.Lifetime.OnApplicationStarted [0] - MESSAGE: Hosting environment: Development
+ 2025-07-21 10:59:57,719  INFO Microsoft.Hosting.Lifetime.Invoke [0] - MESSAGE: Content root path: D:\Repos\Quiero Jugar\QuierojugarService
+ 2025-07-21 11:00:01,890  WARN Microsoft.AspNetCore.HttpsPolicy.HttpsRedirectionMiddleware.? [?] - MESSAGE: Failed to determine the https port for redirect.
+ 2025-07-21 11:00:03,049  INFO BasicAuthenticationHandler.? [?] - MESSAGE: BasicAuthentication was not authenticated. Failure message: Invalid Username or Password
+ 2025-07-21 11:02:28,500  INFO Microsoft.Hosting.Lifetime.? [?] - MESSAGE: Now listening on: http://0.0.0.0:5443
+ 2025-07-21 11:02:28,559  INFO Microsoft.Hosting.Lifetime.OnApplicationStarted [0] - MESSAGE: Application started. Press Ctrl+C to shut down.
+ 2025-07-21 11:02:28,562  INFO Microsoft.Hosting.Lifetime.OnApplicationStarted [0] - MESSAGE: Hosting environment: Development
+ 2025-07-21 11:02:28,563  INFO Microsoft.Hosting.Lifetime.Invoke [0] - MESSAGE: Content root path: D:\Repos\Quiero Jugar\QuierojugarService
+ 2025-07-21 11:02:31,479  WARN Microsoft.AspNetCore.HttpsPolicy.HttpsRedirectionMiddleware.? [?] - MESSAGE: Failed to determine the https port for redirect.
+ 2025-07-21 11:02:32,606  INFO BasicAuthenticationHandler.? [?] - MESSAGE: BasicAuthentication was not authenticated. Failure message: Invalid Username or Password
+ 2025-07-21 11:03:45,335  INFO Microsoft.Hosting.Lifetime.? [?] - MESSAGE: Now listening on: http://0.0.0.0:5443
+ 2025-07-21 11:03:45,398  INFO Microsoft.Hosting.Lifetime.OnApplicationStarted [0] - MESSAGE: Application started. Press Ctrl+C to shut down.
+ 2025-07-21 11:03:45,401  INFO Microsoft.Hosting.Lifetime.OnApplicationStarted [0] - MESSAGE: Hosting environment: Development
+ 2025-07-21 11:03:45,403  INFO Microsoft.Hosting.Lifetime.Invoke [0] - MESSAGE: Content root path: D:\Repos\Quiero Jugar\QuierojugarService
+ 2025-07-21 11:04:00,934  WARN Microsoft.AspNetCore.HttpsPolicy.HttpsRedirectionMiddleware.? [?] - MESSAGE: Failed to determine the https port for redirect.
+ 2025-07-21 11:04:02,350  INFO BasicAuthenticationHandler.? [?] - MESSAGE: BasicAuthentication was not authenticated. Failure message: Invalid Username or Password
+ 2025-07-21 11:11:06,977  INFO Microsoft.Hosting.Lifetime.? [?] - MESSAGE: Now listening on: http://0.0.0.0:5443
+ 2025-07-21 11:11:07,040  INFO Microsoft.Hosting.Lifetime.OnApplicationStarted [0] - MESSAGE: Application started. Press Ctrl+C to shut down.
+ 2025-07-21 11:11:07,042  INFO Microsoft.Hosting.Lifetime.OnApplicationStarted [0] - MESSAGE: Hosting environment: Development
+ 2025-07-21 11:11:07,043  INFO Microsoft.Hosting.Lifetime.Invoke [0] - MESSAGE: Content root path: D:\Repos\Quiero Jugar\QuierojugarService
+ 2025-07-21 11:11:09,822  WARN Microsoft.AspNetCore.HttpsPolicy.HttpsRedirectionMiddleware.? [?] - MESSAGE: Failed to determine the https port for redirect.
+ 2025-07-21 11:11:10,952  INFO BasicAuthenticationHandler.? [?] - MESSAGE: BasicAuthentication was not authenticated. Failure message: Invalid Username or Password
+ 2025-07-21 11:20:27,729  INFO Microsoft.Hosting.Lifetime.? [?] - MESSAGE: Now listening on: http://0.0.0.0:5443
+ 2025-07-21 11:20:27,786  INFO Microsoft.Hosting.Lifetime.OnApplicationStarted [0] - MESSAGE: Application started. Press Ctrl+C to shut down.
+ 2025-07-21 11:20:27,788  INFO Microsoft.Hosting.Lifetime.OnApplicationStarted [0] - MESSAGE: Hosting environment: Development
+ 2025-07-21 11:20:27,790  INFO Microsoft.Hosting.Lifetime.Invoke [0] - MESSAGE: Content root path: D:\Repos\Quiero Jugar\QuierojugarService
+ 2025-07-21 11:20:31,522  WARN Microsoft.AspNetCore.HttpsPolicy.HttpsRedirectionMiddleware.? [?] - MESSAGE: Failed to determine the https port for redirect.
+ 2025-07-21 11:20:32,650  INFO BasicAuthenticationHandler.? [?] - MESSAGE: BasicAuthentication was not authenticated. Failure message: Invalid Username or Password
+ 2025-07-21 11:23:02,619  INFO Microsoft.Hosting.Lifetime.? [?] - MESSAGE: Now listening on: http://0.0.0.0:5443
+ 2025-07-21 11:23:02,682  INFO Microsoft.Hosting.Lifetime.OnApplicationStarted [0] - MESSAGE: Application started. Press Ctrl+C to shut down.
+ 2025-07-21 11:23:02,684  INFO Microsoft.Hosting.Lifetime.OnApplicationStarted [0] - MESSAGE: Hosting environment: Development
+ 2025-07-21 11:23:02,685  INFO Microsoft.Hosting.Lifetime.Invoke [0] - MESSAGE: Content root path: D:\Repos\Quiero Jugar\QuierojugarService
+ 2025-07-21 11:23:08,068  WARN Microsoft.AspNetCore.HttpsPolicy.HttpsRedirectionMiddleware.? [?] - MESSAGE: Failed to determine the https port for redirect.
+ 2025-07-21 11:23:09,474  INFO BasicAuthenticationHandler.? [?] - MESSAGE: BasicAuthentication was not authenticated. Failure message: Invalid Username or Password
+ 2025-07-21 11:23:47,069  INFO BasicAuthenticationHandler.? [?] - MESSAGE: BasicAuthentication was not authenticated. Failure message: Invalid Username or Password
+ 2025-07-21 11:25:39,861  INFO Microsoft.Hosting.Lifetime.? [?] - MESSAGE: Now listening on: http://0.0.0.0:5443
+ 2025-07-21 11:25:39,920  INFO Microsoft.Hosting.Lifetime.OnApplicationStarted [0] - MESSAGE: Application started. Press Ctrl+C to shut down.
+ 2025-07-21 11:25:39,922  INFO Microsoft.Hosting.Lifetime.OnApplicationStarted [0] - MESSAGE: Hosting environment: Development
+ 2025-07-21 11:25:39,923  INFO Microsoft.Hosting.Lifetime.Invoke [0] - MESSAGE: Content root path: D:\Repos\Quiero Jugar\QuierojugarService
+ 2025-07-21 11:25:42,094  WARN Microsoft.AspNetCore.HttpsPolicy.HttpsRedirectionMiddleware.? [?] - MESSAGE: Failed to determine the https port for redirect.
+ 2025-07-21 11:25:43,232  INFO BasicAuthenticationHandler.? [?] - MESSAGE: BasicAuthentication was not authenticated. Failure message: Invalid Username or Password
+ 2025-07-21 11:27:21,006  INFO Microsoft.Hosting.Lifetime.? [?] - MESSAGE: Now listening on: http://0.0.0.0:5443
+ 2025-07-21 11:27:21,068  INFO Microsoft.Hosting.Lifetime.OnApplicationStarted [0] - MESSAGE: Application started. Press Ctrl+C to shut down.
+ 2025-07-21 11:27:21,070  INFO Microsoft.Hosting.Lifetime.OnApplicationStarted [0] - MESSAGE: Hosting environment: Development
+ 2025-07-21 11:27:21,071  INFO Microsoft.Hosting.Lifetime.Invoke [0] - MESSAGE: Content root path: D:\Repos\Quiero Jugar\QuierojugarService
+ 2025-07-21 11:27:35,435  WARN Microsoft.AspNetCore.HttpsPolicy.HttpsRedirectionMiddleware.? [?] - MESSAGE: Failed to determine the https port for redirect.
+ 2025-07-21 11:27:36,840  INFO BasicAuthenticationHandler.? [?] - MESSAGE: BasicAuthentication was not authenticated. Failure message: Invalid Username or Password
+ 2025-07-21 11:29:52,184  INFO Microsoft.Hosting.Lifetime.? [?] - MESSAGE: Now listening on: http://0.0.0.0:5443
+ 2025-07-21 11:29:52,251  INFO Microsoft.Hosting.Lifetime.OnApplicationStarted [0] - MESSAGE: Application started. Press Ctrl+C to shut down.
+ 2025-07-21 11:29:52,254  INFO Microsoft.Hosting.Lifetime.OnApplicationStarted [0] - MESSAGE: Hosting environment: Development
+ 2025-07-21 11:29:52,255  INFO Microsoft.Hosting.Lifetime.Invoke [0] - MESSAGE: Content root path: D:\Repos\Quiero Jugar\QuierojugarService
+ 2025-07-21 11:30:05,696  WARN Microsoft.AspNetCore.HttpsPolicy.HttpsRedirectionMiddleware.? [?] - MESSAGE: Failed to determine the https port for redirect.
+ 2025-07-21 11:30:07,112  INFO BasicAuthenticationHandler.? [?] - MESSAGE: BasicAuthentication was not authenticated. Failure message: Invalid Username or Password
+ 2025-07-21 11:37:23,071  INFO Microsoft.Hosting.Lifetime.? [?] - MESSAGE: Now listening on: http://0.0.0.0:5443
+ 2025-07-21 11:37:23,132  INFO Microsoft.Hosting.Lifetime.OnApplicationStarted [0] - MESSAGE: Application started. Press Ctrl+C to shut down.
+ 2025-07-21 11:37:23,134  INFO Microsoft.Hosting.Lifetime.OnApplicationStarted [0] - MESSAGE: Hosting environment: Development
+ 2025-07-21 11:37:23,135  INFO Microsoft.Hosting.Lifetime.Invoke [0] - MESSAGE: Content root path: D:\Repos\Quiero Jugar\QuierojugarService
+ 2025-07-21 11:37:33,529  WARN Microsoft.AspNetCore.HttpsPolicy.HttpsRedirectionMiddleware.? [?] - MESSAGE: Failed to determine the https port for redirect.
+ 2025-07-21 11:37:34,934  INFO BasicAuthenticationHandler.? [?] - MESSAGE: BasicAuthentication was not authenticated. Failure message: Invalid Username or Password
+ 
